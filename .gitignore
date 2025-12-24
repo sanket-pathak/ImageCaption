@@ -1,0 +1,32 @@
+# Virtual environment
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large ML files
+*.h5
+*.p
+*.npz
+
+# Dataset images
+Flickr8k_Dataset/
+
+# Logs and outputs
+logs/
+*.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
